@@ -3,115 +3,403 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Términos y Condiciones — Encárgalo</title>
+<title>Términos y Condiciones Generales de Uso del Ecosistema Tecnológico Encárgalo</title>
 <style>
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: "Times New Roman", Times, Georgia, "Liberation Serif", serif;
     color: #111827;
-    line-height: 1.6;
-    background: #ffffff;
+    line-height: 1.52;
+    background: #fafafa;
+    font-size: 13.5px;
+    text-align: justify;
+    hyphens: auto;
   }
   .container {
-    max-width: 720px;
+    max-width: 900px;
     margin: 0 auto;
-    padding: 32px 20px 64px;
+    padding: 40px 28px 80px;
+    background: #ffffff;
+    border-left: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+  }
+  .doc-header {
+    border-bottom: 2px solid #111827;
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    text-align: left;
+  }
+  .doc-kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #fc6b2b;
+    margin-bottom: 6px;
   }
   h1 {
-    font-size: 26px;
+    font-size: 23px;
     font-weight: 800;
     color: #111827;
-    margin-bottom: 4px;
+    margin: 0 0 8px;
+    line-height: 1.25;
   }
   .updated {
-    font-size: 13px;
-    color: #9CA3AF;
-    margin-bottom: 32px;
+    font-size: 12px;
+    color: #4b5563;
+    line-height: 1.5;
+  }
+  .notice-box {
+    border: 1px solid #111827;
+    background: #f9fafb;
+    padding: 14px 16px;
+    margin: 18px 0 26px;
+    font-size: 12.2px;
+    line-height: 1.45;
+    text-transform: none;
+  }
+  @media (max-width: 680px) {
+    .container { padding: 24px 16px 60px; }
   }
   h2 {
-    font-size: 18px;
-    font-weight: 700;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
     color: #111827;
-    margin-top: 32px;
-    margin-bottom: 8px;
+    margin-top: 34px;
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #d1d5db;
+    text-align: left;
+  }
+  h3 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-top: 20px;
+    margin-bottom: 6px;
+    text-align: left;
+  }
+  h4 {
+    font-size: 12.8px;
+    font-weight: 700;
+    color: #374151;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    text-align: left;
   }
   p, li {
-    font-size: 15px;
-    color: #374151;
+    color: #1f2937;
+    margin-top: 0;
+    margin-bottom: 10px;
   }
-  ul {
-    padding-left: 20px;
+  ul, ol {
+    padding-left: 22px;
+    margin-top: 4px;
+    margin-bottom: 12px;
   }
-  strong {
-    color: #111827;
-  }
+  ol.alpha { list-style-type: lower-alpha; }
+  ol.roman { list-style-type: lower-roman; }
+  strong { color: #111827; }
   a {
-    color: #fc6b2b;
-    text-decoration: none;
+    color: #c2410c;
+    text-decoration: underline;
     font-weight: 600;
   }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 18px;
+    font-size: 11.8px;
+    text-align: left;
+  }
+  th, td {
+    border: 1px solid #d1d5db;
+    padding: 7px 9px;
+    vertical-align: top;
+    line-height: 1.4;
+  }
+  th {
+    background: #f3f4f6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    color: #111827;
+  }
+  .small-caps {
+    text-transform: uppercase;
+    font-size: 12.2px;
+    letter-spacing: 0.2px;
+  }
+  .legal-footer {
+    margin-top: 44px;
+    padding-top: 16px;
+    border-top: 2px solid #111827;
+    font-size: 12px;
+    color: #4b5563;
+  }
 </style>
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1778975966550198');
+      fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1778975966550198&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="container">
-  <h1>Términos y Condiciones</h1>
-  <div class="updated">Última actualización: 25 de agosto de 2026</div>
+  <div class="doc-header">
+    <div class="doc-kicker">Instrumento Jurídico Vinculante · Ecosistema Tecnológico Encárgalo</div>
+    <h1>Términos y Condiciones Generales de Acceso, Contratación, Intermediación Tecnológica, Operación y Uso del Ecosistema Encárgalo</h1>
+    <div class="updated">
+      <strong>Versión:</strong> 3.0.0 (Consolidada Integral del Ecosistema)<br>
+      <strong>Última actualización y entrada en vigor:</strong> 26 de diciembre de 2026<br>
+      <strong>Ámbito de aplicación:</strong> Encárgalo (Clientes) · YoMeEncargo (Encargistas/Conductores) · Encárgalo Negocios (App Móvil de Comercios Aliados) · Encárgalo Panel de Negocios (Plataforma Web de Gestión Comercial) · Sitio Web Oficial (encargalo.app)<br>
+      <strong>Documentos complementarios inseparables:</strong> <a href="politica-de-privacidad.html">Política Integral de Privacidad y Protección de Datos Personales</a> · <a href="eliminar-cuenta.html">Procedimiento de Eliminación de Cuenta y Supresión de Datos</a>
+    </div>
+  </div>
 
-  <h2>1. Aceptación de los términos</h2>
-  <p>Al crear una cuenta o usar alguna de nuestras apps —<strong>Encárgalo</strong> (clientes) o <strong>yome-encargo</strong> (encargistas/riders)— aceptas estos Términos y Condiciones junto con nuestra Política de Privacidad. Si no estás de acuerdo, no debes usar la app.</p>
+  <div class="notice-box">
+    <strong>AVISO LEGAL PRELIMINAR DE LECTURA OBLIGATORIA Y EXHORTACIÓN A LA REVISIÓN ÍNTEGRA:</strong> EL PRESENTE INSTRUMENTO CONSTITUYE UN CONTRATO DE ADHESIÓN DE NATURALEZA ELECTRÓNICA, MERCANTIL Y TECNOLÓGICA CELEBRADO ENTRE USTED (EN LO SUCESIVO, Y SEGÚN CORRESPONDA A SU PERFIL, EL «USUARIO», «CLIENTE», «CONSUMIDOR FINAL», «ENCARGISTA», «CONDUCTOR», «REPARTIDOR», «COMERCIO ALIADO», «TIENDA ALIADA», «ESTABLECIMIENTO» O «EMPLEADO AUTORIZADO») Y <strong>ENCÁRGALO</strong> (EN LO SUCESIVO, «ENCÁRGALO», «LA PLATAFORMA» O «EL OPERADOR»). AL ACCEDER, DESCARGAR, INSTALAR, ACTUALIZAR, NAVEGAR, REGISTRARSE, AUTENTICARSE MEDIANTE TELÉFONO, CONTRASEÑA O GOOGLE SIGN-IN, MARCAR LA CASILLA DE ACEPTACIÓN, EMITIR O RECIBIR ÓRDENES, ACEPTAR OFERTAS, GESTIONAR CATÁLOGOS, UTILIZAR LA BILLETERA INTERNA O CONTINUAR UTILIZANDO CUALQUIERA DE LAS APLICACIONES MÓVILES, INTERFACES WEB, servicios de servidor, WEBSOCKETS O SERVICIOS QUE CONFORMAN EL ECOSISTEMA ENCÁRGALO, USTED DECLARA, RECONOCE, GARANTIZA Y MANIFIESTA DE MANERA LIBRE, EXPRESA, INFORMADA, INEQUÍVOCA E IRREVOCABLE QUE HA LEÍDO, COMPRENDIDO Y ACEPTADO EN SU TOTALIDAD, SIN RESERVA, CONDICIÓN NI LIMITACIÓN ALGUNA, TODAS Y CADA UNA DE LAS CLÁUSULAS, SUBCLÁUSULAS, ANEXOS, REGLAS OPERATIVAS, LIMITACIONES DE RESPONSABILIDAD, CONDICIONES FINANCIERAS Y ESTIPULACIONES DE RESOLUCIÓN DE CONTROVERSIAS CONTENIDAS EN EL PRESENTE DOCUMENTO, ASÍ COMO EN SU POLÍTICA DE PRIVACIDAD. SI USTED NO ESTÁ DE ACUERDO CON CUALQUIER DISPOSICIÓN AQUÍ CONTENIDA, DEBERÁ ABSTENERSE DE INMEDIATO DE INSTALAR, ACCEDER O UTILIZAR EL ECOSISTEMA ENCÁRGALO.
+  </div>
 
-  <h2>2. Descripción del servicio</h2>
-  <p>Encárgalo es una plataforma que conecta usuarios con tiendas aliadas y encargistas (repartidores) para la compra y entrega de productos. La app Encárgalo está dirigida a los usuarios que realizan pedidos, y la app yome-encargo está dirigida a los encargistas que los entregan. Encárgalo actúa como intermediario tecnológico y no es responsable directo de la calidad de los productos vendidos por las tiendas aliadas.</p>
+  <h2 id="c1">1. Declaración Preliminar, Naturaleza e Integridad Contractual</h2>
+  <p><strong>1.1. Vinculación jurídica inmediata.</strong> El presente instrumento (en adelante, los «Términos y Condiciones») regula de forma integral, unitaria, acumulativa y jurídicamente vinculante el acceso, registro, instalación, configuración, navegación, interacción y explotación operativa de todas y cada una de las plataformas informáticas, aplicaciones móviles nativas o híbridas, paneles administrativos web, interfaces de programación de aplicaciones (servicios de servidor), canales de comunicación bidireccional en tiempo real mediante protocolos comunicación en tiempo real, microservicios de despacho, mensajería, notificaciones y telemetría, así como el sitio web oficial https://encargalo.app, todos ellos operados bajo la marca comercial y denominación tecnológica <strong>Encárgalo</strong>.</p>
+  <p><strong>1.2. Integración documental inseparable.</strong> Forman parte integrante, inseparable e indivisible de los presentes Términos y Condiciones: (a) la <a href="politica-de-privacidad.html">Política Integral de Privacidad y Protección de Datos Personales</a>; (b) la guía y condiciones de <a href="eliminar-cuenta.html">Eliminación de Cuenta y Supresión de Datos</a>; (c) los términos adicionales, políticas de uso y exenciones de responsabilidad exhibidos por proveedores tecnológicos terceros integrados en las aplicaciones (en particular, los términos de navegación y mapas de Google LLC mostrados antes de inicializar el módulo de guiado giro a giro en <strong>YoMeEncargo</strong>); y (d) cualesquiera anexos, directrices operativas, comunicados oficiales, tarifas, esquemas de comisiones, reglas de promoción o condiciones particulares que Encárgalo publique dentro de cualquiera de sus interfaces o notifique mediante los canales oficiales previstos en la Cláusula 29.</p>
+  <p><strong>1.3. Prevalencia interpretativa.</strong> En caso de contradicción, discrepancia o ambigüedad entre el texto de una cláusula general aplicable a todo el ecosistema y una cláusula específica aplicable a una vertical concreta (Comercio, Express, Viajes o Envíos) o a un rol determinado (Cliente, Encargista/Conductor o Comercio Aliado/Empleado), prevalecerá la disposición específica respecto del supuesto particular regulado, subsistiendo en todo lo demás la plena vigencia, eficacia y exigibilidad de las disposiciones generales.</p>
+  <p><strong>1.4. Aceptación mediante actos concluyentes.</strong> Sin perjuicio de los mecanismos de consentimiento expreso (tales como la marcación de la casilla de verificación en el paso de registro de la aplicación <strong>Encárgalo</strong> o la aceptación del aviso legal en la pantalla de bienvenida e inicio de sesión con Google Sign-In), la descarga, ejecución, consulta, envío de formularios, pulsación de botones de confirmación, conexión a sesiones de comunicación en tiempo real, recepción o aceptación de pedidos, viajes o envíos, o el mero uso continuado de cualquiera de las aplicaciones del ecosistema —incluidas aquellas interfaces destinadas a Comercios Aliados y Encargistas— constituye aceptación tácita e inequívoca de estos Términos y Condiciones en su versión vigente al momento de cada interacción.</p>
 
-  <h2>3. Cuenta de usuario</h2>
+  <h2 id="c2">2. Glosario Exhaustivo de Definiciones</h2>
+  <p>Para todos los efectos legales, interpretativos, técnicos, financieros y operativos de este contrato, los términos que se enumeran a continuación, ya sean empleados en singular o en plural, en masculino o en femenino, tendrán única y exclusivamente el significado que seguidamente se les asigna:</p>
+  <ol class="alpha">
+    <li><strong>«Ecosistema Encárgalo» o «Plataforma»:</strong> El conjunto interconectado de software, infraestructura en la nube, bases de datos relacionales y en memoria, servicios de indexación geoespacial, canales de comunicación en tiempo real, servicios de servidor, sitios web y aplicaciones móviles y web descritas en la Cláusula 3.</li>
+    <li><strong>«Usuario Cliente» o «Cliente»:</strong> Toda persona natural mayor de dieciocho (18) años que crea o utiliza una cuenta en la aplicación móvil <strong>Encárgalo</strong> con el propósito de explorar catálogos, solicitar cotizaciones, emitir pedidos de productos, contratar servicios de transporte de pasajeros en la modalidad de Viajes o gestionar el traslado de paquetería en la modalidad de Envíos.</li>
+    <li><strong>«Encargista», «Conductor», «Repartidor» o «Rider»:</strong> Toda persona natural independiente mayor de dieciocho (18) años que, previa aprobación de su expediente digital de verificación (KYC) y de su vehículo (moto, bicicleta o carro), accede a la aplicación móvil <strong>YoMeEncargo</strong> para prestar, de forma autónoma, independiente y sin relación de subordinación laboral con Encárgalo, servicios de reparto de pedidos, mensajería/envíos o traslado de pasajeros.</li>
+    <li><strong>«Comercio Aliado», «Tienda Aliada», «Local» o «Establecimiento»:</strong> Toda persona jurídica o natural dedicada al expendio de bienes, alimentos, víveres o productos comerciales que, mediante acuerdo comercial con Encárgalo, exhibe su oferta y procesa pedidos a través de la Plataforma y gestiona su operación mediante <strong>Encárgalo Negocios</strong> y/o el <strong>Panel de Negocios</strong>.</li>
+    <li><strong>«Empleado Autorizado»:</strong> Toda persona natural designada por un Comercio Aliado a quien se le otorgan credenciales telefónicas y de contraseña para autenticarse en <strong>Encárgalo Negocios</strong> o en el <strong>Panel de Negocios</strong> en representación del Comercio Aliado y bajo la exclusiva responsabilidad de este último.</li>
+    <li><strong>«Pedido» u «Orden»:</strong> Solicitud electrónica de compra y entrega de bienes emitida por un Cliente a través de <strong>Encárgalo</strong> dirigida a un Comercio Aliado (incluyendo tiendas generales, supermercados, minimarkets o establecimientos de la vertical Encárgalo Express), con o sin asignación de un Encargista para su transporte.</li>
+    <li><strong>«Viaje» o «Traslado de Pasajeros»:</strong> Solicitud electrónica de movilidad personal emitida por un Cliente en <strong>Encárgalo</strong> para ser trasladado desde un punto de origen hasta un punto de destino por un Conductor independiente en modalidad «viajes» (moto o carro) a través de <strong>YoMeEncargo</strong>.</li>
+    <li><strong>«Envío» o «Paquetería»:</strong> Solicitud electrónica emitida por un Cliente en <strong>Encárgalo</strong> para la recolección, transporte y entrega de un paquete, documento o bien permitido entre un Remitente y un Destinatario designados por el Cliente, ejecutada por un Encargista en <strong>YoMeEncargo</strong>.</li>
+    <li><strong>«Remitente» y «Destinatario»:</strong> Las personas físicas o jurídicas identificadas por el Cliente (mediante ingreso manual, selección de su propio perfil o importación puntual desde la agenda de contactos de su dispositivo) como responsables de entregar o recibir un paquete en un Envío.</li>
+    <li><strong>«Código OTP» o «Código de Verificación»:</strong> Secuencia numérica aleatoria de un solo uso (habitualmente de cuatro [4] dígitos para retiro en tienda, entrega de pedidos, recolección/entrega de envíos e inicio/finalización de viajes, o de seis [6] a ocho [8] dígitos para autorizaciones bancarias de Débito Inmediato) destinada a acreditar de manera fehaciente el perfeccionamiento de una acción o transferencia de custodia.</li>
+    <li><strong>«Tasa BCV»:</strong> El tipo de cambio oficial de referencia publicado o derivado del Banco Central de Venezuela y provisto por el backend de Encárgalo en el instante de cada cotización, cálculo o liquidación para la conversión entre dólares estadounidenses referenciales (USD / Ref.) y bolívares venezolanos (Bs.).</li>
+    <li><strong>«Billetera Interna» o «Mi Tarjeta» (Clientes):</strong> Registro contable interno mantenido en la Plataforma a favor del Cliente, expresado en bolívares y referencia en dólares, alimentado exclusivamente por excedentes de pago, acreditaciones por pagos incompletos, reembolsos por pedidos rechazados, cancelaciones de viajes/envíos pagados o ajustes de la Plataforma, no constituyendo en modo alguno una cuenta bancaria, producto de captación, depósito a la vista, fideicomiso ni dinero electrónico regulado por la Superintendencia de las Instituciones del Sector Bancario (SUDEBAN).</li>
+    <li><strong>«Saldo del Encargista» (YoMeEncargo):</strong> Registro contable bimonetario interno (bolívares como moneda principal de liquidación y USD como referencia según tasa BCV congelada por movimiento) que refleja los devengos por entregas, envíos y viajes, bonificaciones, comisiones de plataforma, cobros en efectivo retenidos, deudas y retiros del Encargista.</li>
+    <li><strong>«Expediente Digital» o «KYC»:</strong> Conjunto de datos declarativos, fotografías personales, documentos de identidad y tránsito y registros fotográficos del vehículo cargados por el aspirante a Encargista en <strong>YoMeEncargo</strong> para su evaluación administrativa previa a la habilitación operativa.</li>
+    <li><strong>«Zona de Cobertura» o «Geocerca»:</strong> Delimitación geográfica calculada por los servidores de Encárgalo (incluyendo índices espaciales hexagonales H3 y coordenadas geodésicas) dentro de la cual se habilita la visualización de comercios, el cálculo de tarifas, la disponibilidad de Encárgalo Express o la asignación de Encargistas.</li>
+    <li><strong>«Fuerza Mayor»:</strong> Todo acontecimiento imprevisible, inevitable, exterior y ajeno al control razonable de Encárgalo que impida, retrase o dificulte gravemente el cumplimiento total o parcial de las obligaciones aquí previstas.</li>
+  </ol>
+
+  <h2 id="c3">3. Arquitectura y Componentes del Ecosistema Encárgalo</h2>
+  <p>El Ecosistema Encárgalo está conformado por las siguientes interfaces y sistemas integrados que comparten una infraestructura centralizada de servidores, autenticación basada en cookies de sesión seguras, almacenamiento multimedia, mensajería en tiempo real y motores de georreferenciación: (a) la aplicación móvil <strong>Encárgalo</strong> (disponible para dispositivos Android e iOS), dirigida a los Usuarios Clientes, consumidores finales y solicitantes de movilidad o mensajería, mediante la cual se habilita la exploración de tiendas, supermercados y Encárgalo Express, la cotización y emisión de pedidos, la solicitud de Viajes en moto o carro y Envíos de paquetería, el procesamiento de pagos mediante Pago Móvil, Débito Inmediato, Efectivo, Mi Tarjeta y Pago Mixto, el rastreo en tiempo real, las solicitudes de devolución y la gestión integral de direcciones y de la cuenta de usuario; (b) la aplicación móvil <strong>YoMeEncargo</strong> (disponible para dispositivos Android e iOS), dirigida a Encargistas, Conductores y Repartidores independientes, que permite el registro y la carga del expediente digital de verificación (KYC), la selección excluyente de modo de trabajo («órdenes» frente a «viajes»), la transmisión de ubicación en primer y segundo plano, la recepción, aceptación y rechazo de ofertas, la navegación giro a giro integrada mediante Google Navigation SDK, la validación de etapas mediante códigos OTP y la gestión de la billetera bimonetaria, cobros en efectivo, tasa BCV y solicitudes de retiro; (c) la aplicación móvil <strong>Encárgalo Negocios</strong> (disponible para dispositivos Android e iOS), dirigida a Comercios Aliados y sus Empleados Autorizados para la operación móvil diaria, que permite la apertura o cierre del local en tiempo real, la recepción de pedidos mediante comunicación en tiempo real con alertas sonoras y hápticas, la aprobación, rechazo y cambio de estado de preparación, la confirmación de retiro por parte del Encargista mediante código OTP de cuatro (4) dígitos, la administración de categorías, sabores, horarios y disponibilidad y la consulta del resumen diario de estadísticas y ventas; (d) la plataforma web <strong>Encárgalo Panel de Negocios</strong> (accesible desde navegadores web de escritorio y dispositivos móviles), igualmente dirigida a Comercios Aliados y sus Empleados Autorizados para la gestión comercial integral, que comprende un tablero Kanban y administración en tiempo real de pedidos vía comunicación en tiempo real, verificación OTP de entrega al Encargista, operaciones de creación, lectura, actualización y eliminación de productos, imágenes, categorías, sabores, adiciones y horarios, aplicación de descuentos comerciales, consulta de estadísticas por día, semana o mes, saldo actual del local y movimientos o liquidaciones (incluyendo exportación CSV donde se encuentre habilitada), consulta en modo de solo lectura de los datos maestros del negocio y canalización de soporte vía WhatsApp; y (e) el sitio web oficial https://encargalo.app, dirigido al público general, prospectos y usuarios provenientes de enlaces profundos (<em>App Links</em>), que provee información institucional, redirección inteligente a perfiles públicos de comercios (encargalo.app/nombre-del-local) y publicación permanente de los documentos legales del ecosistema (términos y condiciones, política de privacidad y eliminación de cuenta).</p>
+  <p><strong>3.1. Unidad e interdependencia técnica.</strong> El Usuario reconoce que la disponibilidad de cualquier componente del ecosistema puede depender de la operatividad concurrente de los demás (por ejemplo, la entrega de un pedido requiere la recepción en <strong>Encárgalo Negocios</strong> o en el <strong>Panel de Negocios</strong>, así como la disponibilidad de un Encargista conectado en <strong>YoMeEncargo</strong>). La inexistencia temporal o falla aislada de un componente no constituirá incumplimiento doloso de Encárgalo.</p>
+  <p><strong>3.2. Equivalencia normativa entre Encárgalo Negocios y Encárgalo Panel de Negocios.</strong> A todos los efectos jurídicos, las obligaciones, restricciones, reglas de operación comercial, tratamiento de datos, confidencialidad, comisiones, liquidaciones y exenciones de responsabilidad previstas en este instrumento para <strong>Encárgalo Negocios</strong> se aplican de forma idéntica, íntegra y acumulativa al <strong>Encárgalo Panel de Negocios</strong> (versión web), y viceversa, con independencia de que una funcionalidad específica se encuentre temporalmente desplegada únicamente en la versión web, únicamente en la aplicación móvil o en ambas.</p>
+
+  <h2 id="c4">4. Capacidad Legal, Registro, Autenticación y Seguridad de Cuentas</h2>
+  <p><strong>4.1. Mayoría de edad y capacidad de obrar.</strong> El acceso y uso del Ecosistema Encárgalo está estrictamente reservado a personas naturales mayores de dieciocho (18) años con plena capacidad jurídica para contratar y obligarse conforme a las leyes de la República Bolivariana de Venezuela (y, en su caso, de la República de Colombia respecto de los números telefónicos habilitados con prefijo +57 o jurisdicciones donde opere la Plataforma). En la aplicación <strong>Encárgalo</strong>, la validación de fecha de nacimiento rechaza registros de menores de dieciocho (18) años. Ningún menor de edad podrá crear cuentas, actuar como Encargista, operar en representación de un Comercio Aliado ni emitir pedidos.</p>
+  <p><strong>4.2. Veracidad y exactitud de los datos de registro.</strong> Al registrarse en cualquier aplicación del ecosistema, el Usuario se obliga a suministrar información cierta, precisa, íntegra, actual y verificable, incluyendo, según el rol: nombres, apellidos, número de teléfono celular en formato internacional (prefijos admitidos +58 Venezuela y, donde la interfaz lo habilite, +57 Colombia), dirección de correo electrónico (opcional o requerida según el flujo), fecha de nacimiento y contraseña alfanumérica de al menos seis (6) caracteres. El Usuario se compromete a actualizar oportunamente sus datos y asume íntegramente las consecuencias derivadas de información falsa, errónea, incompleta o desactualizada.</p>
+  <p><strong>4.3. Autenticación mediante Google Sign-In.</strong> En la aplicación <strong>Encárgalo</strong>, el Cliente puede optar por autenticarse mediante su cuenta oficial de Google. En tal supuesto, Google remite a Encárgalo un token de identidad para validar la sesión. Si la cuenta de Google no tuviere un número telefónico asociado en los registros de Encárgalo, el Usuario deberá suministrar obligatoriamente un número telefónico válido antes de completar la operativa de pedidos, viajes o envíos.</p>
+  <p><strong>4.4. Unicidad de cuenta base para Encargistas.</strong> El aspirante a Encargista en <strong>YoMeEncargo</strong> deberá identificarse con su número telefónico. En caso de no poseer una cuenta previa en Encárgalo, deberá crear previamente una cuenta de usuario base (con nombre, apellido, teléfono, correo electrónico y contraseña) como prerrequisito técnico y jurídico para postular su expediente de verificación.</p>
+  <p><strong>4.5. Credenciales, sesiones y almacenamiento seguro.</strong> Las sesiones activas se mantienen mediante cookies de sesión seguras (de sesión seguras e inaccesibles para terceros) gestionadas por el backend y marcadores cifrados almacenados localmente (en el almacenamiento seguro cifrado de los dispositivos móviles y en el almacenamiento local cifrado del navegador web). El Usuario es el único y exclusivo responsable de: (a) custodiar bajo estricta reserva sus contraseñas, códigos OTP y dispositivos autenticados; (b) no ceder, prestar, alquilar, vender ni compartir su cuenta con terceros; y (c) notificar de forma inmediata a Encárgalo ante cualquier sospecha de acceso no autorizado, robo, pérdida del dispositivo o compromiso de sus credenciales.</p>
+  <p><strong>4.6. Presunción de autoría.</strong> Toda operación, pedido, cotización, confirmación de retiro, ingreso de código OTP, aceptación o rechazo de oferta, solicitud de retiro de saldo, cambio de estado de apertura de tienda o modificación de catálogo ejecutada bajo una sesión autenticada válida se presumirá legalmente realizada por el titular legítimo de la cuenta o por persona expresamente autorizada por este, sin que Encárgalo esté obligado a realizar verificaciones adicionales de identidad.</p>
+
+  <h2 id="c5">5. Naturaleza Jurídica de la Intermediación Tecnológica</h2>
+  <p><strong>5.1. Plataforma de intermediación digital.</strong> Encárgalo opera exclusivamente como un proveedor de servicios de tecnología, software e intermediación digital que facilita el encuentro, la comunicación, la georreferenciación, la cotización referencial y la coordinación logística entre: (a) Usuarios Clientes; (b) Comercios Aliados; y (c) Encargistas/Conductores independientes.</p>
+  <p><strong>5.2. Ausencia de relación de venta directa, transporte o subordinación laboral.</strong> Salvo en aquellos casos en que Encárgalo indique expresamente lo contrario por escrito en una promoción o servicio propio:</p>
+  <ol class="alpha">
+    <li>Encárgalo <strong>no</strong> es propietario, fabricante, productor, manipulador, importador, distribuidor, vendedor ni depositario de los alimentos, bebidas, medicamentos, víveres o artículos comercializados por los Comercios Aliados.</li>
+    <li>Encárgalo <strong>no</strong> es una empresa de transporte público o privado de pasajeros, ni una empresa de transporte de carga, mensajería postal ni servicios de encomienda física; la ejecución material de todo reparto, envío o traslado de pasajeros recae exclusivamente en Encargistas y Conductores independientes.</li>
+    <li>No existe relación laboral, de dependencia, subordinación técnica o jurídica, sociedad, agencia comercial, mandato representativo, empresa conjunta (<em>joint venture</em>) ni franquicia entre Encárgalo y los Encargistas/Conductores ni entre Encárgalo y los Comercios Aliados o sus Empleados Autorizados. Cada parte actúa en su propio nombre, por su cuenta y riesgo, con plena autonomía administrativa, fiscal, parafiscal, laboral y de seguridad social.</li>
+  </ol>
+  <p><strong>5.3. Limitación sobre calidad, tiempos e idoneidad.</strong> Encárgalo no garantiza la disponibilidad ininterrumpida de productos en los comercios, la exactitud absoluta de descripciones, alérgenos, ingredientes o fotografías cargadas por terceros, la idoneidad mecánica o legal de los vehículos de los Encargistas más allá de la revisión documental preliminar, ni el cumplimiento exacto de los tiempos estimados de preparación, recolección, arribo o entrega, los cuales tienen carácter meramente orientativo y pueden variar debido al tráfico, condiciones meteorológicas, fallas eléctricas, conectividad celular o demoras atribuibles a los Comercios Aliados o a los propios Usuarios.</p>
+
+  <h2 id="c6">6. Condiciones Específicas para Usuarios Clientes (App Encárgalo)</h2>
+  <p><strong>6.1. Direcciones de entrega y precisión geoespacial.</strong> El Cliente puede registrar y conservar múltiples direcciones de entrega (clasificadas como Casa, Apartamento con edificio/número o Condominio con nombre/número), incluyendo alias, coordenadas geográficas (latitud y longitud) e instrucciones adicionales de acceso. Es responsabilidad exclusiva del Cliente verificar que la ubicación marcada en el mapa y las referencias escritas sean exactas. Encárgalo no será responsable por demoras, recargos, imposibilidad de entrega o pérdidas ocasionadas por direcciones inexactas, inaccesibles, inseguras o por la ausencia del Cliente o receptor autorizado en el punto designado.</p>
+  <p><strong>6.2. Uso de datos de terceros (agenda de contactos).</strong> Al autorizar el acceso a la agenda de contactos del dispositivo para designar a un Remitente o Destinatario en la vertical de Envíos, el Cliente declara y garantiza contar con la autorización previa, expresa y legítima del titular de dichos datos personales para suministrar su nombre y número telefónico a Encárgalo y al Encargista asignado a efectos de coordinar la recolección y entrega del paquete.</p>
+  <p><strong>6.3. Código de verificación de entrega (OTP).</strong> Para concluir la recepción de pedidos, el Cliente visualizará en la aplicación un código numérico de verificación de cuatro (4) dígitos. El Cliente se obliga a proporcionar dicho código únicamente de manera presencial o directa una vez verificada la identidad del Encargista y la entrega material del pedido. La entrega del código al Encargista constituye prueba plena, suficiente e irrevocable de la recepción conforme del pedido.</p>
+  <p><strong>6.4. Reordenamiento y no cancelación de pedidos comerciales.</strong> Una vez emitido y confirmado el pago de un Pedido dirigido a un Comercio Aliado, la aplicación <strong>Encárgalo</strong> no contempla un botón de cancelación unilateral por parte del Cliente una vez iniciada la tramitación o preparación; el Cliente únicamente podrá solicitar asistencia excepcional a través de los canales oficiales de soporte, cuya procedencia estará sujeta al estado operativo del pedido. La aplicación permite volver a solicitar artículos mediante la función de reordenar («Reordenar») respecto de pedidos completados o rechazados, sujeto a la disponibilidad y precios vigentes al momento del nuevo pedido.</p>
+  <p><strong>6.5. Reclamaciones y soporte al cliente.</strong> Cualquier incidencia relacionada con faltantes, errores de preparación, estado de los alimentos o calidad de los bienes deberá reportarse prontamente mediante los canales oficiales de soporte (WhatsApp +58 422-1750513 o soporte@encargalo.app), acompañando el número de pedido y la evidencia fotográfica pertinente. Encárgalo podrá actuar como mediador de buena fe ante el Comercio Aliado, sin asumir garantía propia sobre el producto.</p>
+
+  <h2 id="c7">7. Vertical de Comercio: Tiendas, Supermercados y Encárgalo Express</h2>
+  <p><strong>7.1. Categorías de establecimientos.</strong> La Plataforma agrupa a los Comercios Aliados en distintas modalidades comerciales, entre las cuales destacan: (a) tiendas y restaurantes generales; (b) supermercados, automercados y minimarkets; y (c) establecimientos integrados al canal de conveniencia y despacho rápido <strong>Encárgalo Express</strong>.</p>
+  <p><strong>7.2. Restricciones por Zona de Cobertura.</strong> La visualización de comercios y la procedencia de un Pedido dependen estrictamente de las coordenadas seleccionadas por el Cliente y de la Zona de Cobertura configurada en la Plataforma. Si un local o la vertical Encárgalo Express no prestaren servicio en la ubicación indicada, la aplicación impedirá la confirmación del pedido («Este local no está en tu zona» / sin cobertura Express), sin que ello genere derecho a indemnización o reclamo alguno.</p>
+  <p><strong>7.3. Variaciones de catálogo, sabores, adiciones y horarios.</strong> Los Comercios Aliados definen, directamente o mediante el equipo de Encárgalo, sus categorías, macro-categorías, sabores, adiciones, reglas de selección mínima y máxima, precios, estado de disponibilidad (activo, oculto o agotado) y ventanas horarias de visualización. En caso de indisponibilidad sobrevenida de un producto tras la emisión de un Pedido, el Comercio Aliado podrá rechazar la orden, en cuyo caso los fondos efectivamente percibidos serán acreditados en la Billetera Interna del Cliente conforme a la Cláusula 12.</p>
+
+  <h2 id="c8">8. Vertical de Movilidad y Traslado de Pasajeros (Viajes)</h2>
+  <p><strong>8.1. Naturaleza del servicio de Viajes.</strong> La vertical de Viajes permite a los Clientes solicitar el traslado personal en motocicleta o automóvil por parte de un Conductor independiente registrado y activo en <strong>YoMeEncargo</strong>. La tarifa estimada se calcula mediante cotización temporal sujeta a fecha de expiración.</p>
+  <p><strong>8.2. Obligaciones y normas de conducta del pasajero.</strong> El Cliente/pasajero se obliga a: (a) encontrarse en el punto de recogida indicado al momento del arribo del Conductor; (b) utilizar en todo momento los implementos de seguridad legalmente exigibles (incluyendo casco protector en traslados en motocicleta y cinturón de seguridad en automóviles); (c) abstenerse de transportar sustancias ilícitas, armas, explosivos, materiales inflamables o bienes cuya tenencia esté prohibida por la ley; (d) abstenerse de agredir verbal o físicamente al Conductor, fumar durante el trayecto o distraer al Conductor; y (e) validar el inicio y finalización del viaje suministrando los códigos numéricos OTP de cuatro (4) dígitos cuando corresponda.</p>
+  <p><strong>8.3. Comunicación directa con el Conductor.</strong> Una vez asignado un Conductor, la aplicación podrá exhibir su nombre, apellido, fotografía de perfil, tipo, marca, modelo, color y placa del vehículo, así como un acceso para realizar llamada telefónica directa a través de la red del operador móvil del Usuario. El Cliente reconoce que las llamadas se cursan fuera de la infraestructura de Encárgalo y no son grabadas ni moderadas por la Plataforma.</p>
+  <p><strong>8.4. Cancelación de Viajes por el Cliente.</strong> El Cliente podrá cancelar un Viaje en estados activos (solicitado, buscando conductor, aceptado, llegando o en progreso), <strong>salvo</strong> mientras el pago se encuentre en proceso de verificación de revisión y verificación de pago, estado durante el cual la cancelación se encuentra expresamente bloqueada por motivos de integridad bancaria («No puedes cancelar mientras verificamos tu pago»). En caso de cancelación procedente o de inexistencia de conductores disponibles respecto de un Viaje previamente pagado, el importe efectivamente percibido será acreditado en la Billetera Interna del Cliente.</p>
+
+  <h2 id="c9">9. Vertical de Mensajería y Envíos de Paquetería (Envíos)</h2>
+  <p><strong>9.1. Límites obligatorios de peso y dimensiones.</strong> El servicio de Envíos está estrictamente limitado a paquetes que no excedan los <strong>cinco kilogramos (5 kg)</strong> de peso ni las dimensiones máximas de <strong>treinta por treinta centímetros (30 × 30 cm)</strong>. El Encargista podrá negarse legítimamente a recolectar cualquier paquete que exceda dichos límites o que no se encuentre debidamente embalado y sellado.</p>
+  <p><strong>9.2. Artículos terminantemente prohibidos.</strong> Queda expresa y absolutamente prohibido utilizar la vertical de Envíos para el transporte de:</p>
+  <ol class="alpha">
+    <li>Dinero en efectivo, divisas, títulos valores al portador, cheques o metales preciosos;</li>
+    <li>Objetos cuyo valor comercial o declarado supere los <strong>cien dólares estadounidenses (USD 100)</strong>;</li>
+    <li>Estupefacientes, sustancias psicotrópicas, drogas ilegales o precursores químicos;</li>
+    <li>Armas de fuego, municiones, explosivos, pólvora, pirotecnia o armas blancas;</li>
+    <li>Materiales inflamables, corrosivos, tóxicos, radiactivos, peligrosos o de riesgo biológico;</li>
+    <li>Animales vivos o restos orgánicos;</li>
+    <li>Mercancía de contrabando, falsificada, hurtada o de procedencia ilícita;</li>
+    <li>Documentos oficiales originales irremplazables cuya pérdida pueda acarrear perjuicios graves.</li>
+  </ol>
+  <p>El Cliente asume de manera exclusiva y sin límite toda responsabilidad civil, administrativa y penal derivada del envío de bienes prohibidos o indebidamente declarados, eximiendo e indemnizando íntegramente a Encárgalo y al Encargista.</p>
+  <p><strong>9.3. Fotografía del paquete y códigos de custodia.</strong> El Cliente podrá adjuntar opcionalmente una fotografía del paquete (capturada mediante cámara o galería, en formato comprimido de hasta 7 MB) para facilitar su identificación visual por parte del Encargista. Para la recolección y entrega se emitirán códigos de verificación de cuatro (4) dígitos que el Cliente deberá compartir —bajo su exclusiva responsabilidad— con el Remitente y el Destinatario (directamente o mediante enlaces externos a WhatsApp o SMS). El suministro de dichos códigos al Encargista certifica la entrega y liberación de custodia del paquete.</p>
+  <p><strong>9.4. Método de pago y cancelación en Envíos.</strong> La vertical de Envíos no admite el método de pago en Efectivo; únicamente podrán utilizarse los métodos electrónicos o de billetera habilitados en la pantalla de pago. Las reglas de cancelación y de bloqueo durante de revisión y verificación de pago son idénticas a las establecidas para la vertical de Viajes en la Cláusula 8.4.</p>
+
+  <h2 id="c10">10. Régimen de Precios, Cotizaciones, Monedas y Tasa BCV</h2>
+  <p><strong>10.1. Exhibición bimonetaria referencial.</strong> Los precios de los productos, tarifas de entrega, comisiones, descuentos y cotizaciones dentro del Ecosistema Encárgalo podrán exhibirse en dólares estadounidenses referenciales (USD / Ref.) y/o en bolívares venezolanos (Bs.). La conversión entre ambas monedas se realiza de conformidad con la tasa de cambio oficial de referencia del Banco Central de Venezuela (<strong>Tasa BCV</strong>) suministrada por los servidores de Encárgalo al momento de cada transacción.</p>
+  <p><strong>10.2. Cotizaciones con vigencia limitada.</strong> Las cotizaciones de pedidos, tarifas estimadas de Viajes y tarifas estimadas de Envíos tienen una vigencia temporal estricta indicada mediante el campo de expiración. Si dicha vigencia expira antes de que el Usuario confirme la transacción, o si se modifica la tasa BCV, la disponibilidad de artículos o la distancia calculada, el Usuario deberá actualizar y aceptar la nueva cotización vigente antes de proceder al pago.</p>
+  <p><strong>10.3. Descuentos y promociones subsidiadas.</strong> Encárgalo y/o los Comercios Aliados podrán ofrecer descuentos porcentuales o de monto fijo por producto, subsidios en la tarifa de entrega o promociones de lanzamiento subsidiadas parcialmente por la Plataforma. Dichas promociones no son acumulables salvo indicación expresa, pueden ser modificadas, limitadas en stock o suspendidas en cualquier momento sin previo aviso, y no constituyen derechos adquiridos. Actualmente, el ecosistema no opera códigos promocionales tipo cupón manual ni programas de referidos remunerados entre usuarios (el <em>Install Referrer</em> de Android se utiliza únicamente para atribuir el enlace profundo de una tienda compartida).</p>
+  <p><strong>10.4. Errores tipográficos o de sistema.</strong> En caso de que por error técnico, fallo de sincronización, alteración cambiaria súbita o error tipográfico manifiesto se muestre un precio irrisorio, nulo o notoriamente desproporcionado respecto del valor de mercado, Encárgalo y/o el Comercio Aliado se reservan el derecho de anular o rechazar el Pedido afectado, procediendo a reintegrar o acreditar en la Billetera Interna cualquier monto que el Cliente hubiese pagado efectivamente.</p>
+
+  <h2 id="c11">11. Métodos de Pago, Validación Bancaria, Débito Inmediato y Pago Mixto</h2>
+  <p><strong>11.1. Medios de pago habilitados.</strong> Según la vertical y disponibilidad operativa, los Clientes podrán abonar sus obligaciones mediante los siguientes mecanismos:</p>
+  <ol class="alpha">
+    <li><strong>Pago Móvil Interbancario:</strong> Transferencia electrónica en bolívares a la cuenta receptora o código QR indicado en la aplicación. Para la validación automatizada, el Cliente deberá registrar con absoluta precisión: (i) código del banco emisor (dentro de la lista de bancos venezolanos soportados), (ii) número telefónico del pagador, (iii) número de referencia bancaria (de seis [6] a treinta y dos [32] dígitos) y (iv) fecha local del movimiento. Mientras la transacción es validada, el pedido, viaje o envío permanecerá en estado de revisión y verificación de pago.</li>
+    <li><strong>Débito Inmediato Bancario:</strong> Autorización electrónica de cargo directo en cuenta bancaria venezolana mediante validación de factor múltiple (OTP SMS de seis [6] a ocho [8] dígitos con período mínimo de reenvío de sesenta [60] segundos). Requiere suministro de código de banco, documento de identidad (prefijo V, E, J, G o C y número) y número telefónico asociado. El Usuario autoriza irrevocablemente el débito por el monto total de la transacción confirmada.</li>
+    <li><strong>Billetera Interna («Mi Tarjeta» / Balance):</strong> Aplicación del saldo disponible en la cuenta interna de Encárgalo del Cliente para cubrir total o parcialmente (en pago mixto) el importe adeudado.</li>
+    <li><strong>Efectivo:</strong> Pago directo en moneda física al momento de la entrega del pedido o finalización del viaje (disponible en pedidos comerciales y Viajes; expresamente <strong>no disponible</strong> en la vertical de Envíos).</li>
+    <li><strong>Pago Mixto:</strong> Combinación permitida de hasta dos (2) métodos de pago distintos en una misma operación (por ejemplo, Billetera Interna con Pago Móvil, Débito Inmediato o Efectivo; o Efectivo con Pago Móvil o Débito Inmediato). Queda técnicamente prohibido combinar Pago Móvil y Débito Inmediato en una misma orden. Cuando se utilice la Billetera Interna en modalidad mixta, el monto mínimo a aplicar desde dicha billetera equivaldrá al contravalor de un dólar estadounidense (USD 1,00) calculado a la Tasa BCV vigente.</li>
+  </ol>
+  <p><strong>11.2. Exactitud de pagos y discrepancias.</strong> El Cliente es exclusivamente responsable de verificar que el monto transferido coincida exactamente con el importe exacto en bolívares indicado al momento de la cotización. Si el Cliente transfiriere un monto <em>superior</em> al debido, el excedente podrá acreditarse automáticamente en su Billetera Interna. Si el Cliente transfiriere un monto <em>insuficiente</em>, el Pedido, Viaje o Envío será rechazado y el monto efectivamente recibido y conciliado será acreditado como crédito parcial en su Billetera Interna.</p>
+
+  <h2 id="c12">12. Billetera Interna («Mi Tarjeta»), Créditos, Devoluciones y Reembolsos</h2>
+  <p><strong>12.1. Origen exclusivo y naturaleza no bancaria.</strong> La aplicación <strong>Encárgalo</strong> no ofrece funcionalidad de recarga directa ni depósito voluntario de dinero. Los saldos reflejados en «Mi Tarjeta» proceden únicamente de: (a) excedentes de Pago Móvil; (b) acreditaciones por pagos insuficientes en órdenes rechazadas; (c) reintegros derivados del rechazo de pedidos por el Comercio Aliado tras haberse confirmado el pago; (d) cancelaciones o falta de conductor en Viajes o Envíos previamente pagados; y (e) ajustes manuales de crédito o débito aplicados por la administración para corregir incidencias contables. Dicho saldo no genera intereses, no es transferible entre terceros usuarios ni constituye un producto bancario regulado.</p>
+  <p><strong>12.2. Solicitud de devolución a Pago Móvil.</strong> Únicamente respecto de aquellos créditos o pedidos expresamente habilitados como elegibles para devolución y dentro de la ventana temporal perentoria mostrada en pantalla, el Cliente podrá solicitar la devolución monetaria de su saldo elegible hacia una cuenta bancaria receptora de Pago Móvil en Venezuela. Para ello deberá suministrar: número telefónico afiliado, código de banco y número de cédula de identidad o RIF (V, E, J, G o C). Vencido el plazo de elegibilidad, el saldo permanecerá disponible exclusivamente para consumo dentro del Ecosistema Encárgalo.</p>
+  <p><strong>12.3. Retención y tramitación de devoluciones.</strong> Una vez enviada la solicitud de reembolso, los fondos quedan retenidos preventivamente en estado pendiente o aceptado. Si la devolución se completa, la Plataforma podrá adjuntar comprobante visual de la transferencia efectuada. Si la solicitud fuere rechazada por datos bancarios incorrectos, inconsistencias o sospecha de fraude, se informará el motivo correspondiente y el importe retenido será restituido a la Billetera Interna del Cliente. El Cliente asume la total responsabilidad por la exactitud de los datos de Pago Móvil registrados para recibir reembolsos.</p>
+
+  <h2 id="c13">13. Condiciones Específicas para Encargistas y Conductores (App YoMeEncargo)</h2>
+  <p><strong>13.1. Autonomía jurídica e independencia.</strong> El Encargista que se registra y opera mediante <strong>YoMeEncargo</strong> declara ser un trabajador o prestador de servicios independiente. Decide libremente si se conecta o desconecta, qué modo de trabajo activa, qué ofertas acepta o rechaza y el tiempo que dedica a utilizar la Plataforma, sin exclusividad ni horario mínimo impuesto por Encárgalo.</p>
+  <p><strong>13.2. Asunción de costos, equipos y seguros.</strong> Corren exclusiva e íntegramente por cuenta del Encargista todos los gastos derivados de su actividad, incluyendo, a título enunciativo: adquisición, mantenimiento, combustible, repuestos, lubricantes y estacionamiento del vehículo; teléfono inteligente, batería, plan de datos móviles y accesorios; seguros de responsabilidad civil vehicular (RCV), seguros de vida o accidentes personales; tributos, tasas, impuestos municipales o nacionales, y obligaciones frente al sistema de seguridad social.</p>
+  <p><strong>13.3. Licencias y cumplimiento normativo vial.</strong> El Encargista declara poseer y mantener vigentes durante todo el tiempo en que utilice la Plataforma todas las licencias de conducir, certificados médicos, títulos de propiedad, carnet de circulación, tarjeta de circulación, placas identificatorias (excepto para bicicletas, cuando no sea legalmente exigible) y pólizas exigidas por la normativa de tránsito terrestre aplicable. Asimismo, se obliga a conducir de manera prudente, responsable y respetando las señales y límites de velocidad vigentes.</p>
+  <p><strong>13.4. Prohibición de sustitución no autorizada.</strong> La autorización para operar en <strong>YoMeEncargo</strong> es personalísima e intransferible (<em>intuitu personae</em>). Queda estrictamente prohibido prestar, alquilar o ceder la cuenta a terceros, o efectuar entregas o viajes utilizando un vehículo distinto al registrado y aprobado en el Expediente Digital. El incumplimiento de esta regla acarreará la suspensión definitiva inmediata de la cuenta.</p>
+
+  <h2 id="c14">14. Expediente Digital, KYC, Verificación Documental y Estado de Vehículos</h2>
+  <p><strong>14.1. Documentación obligatoria.</strong> Para acceder al estado operativo activo, el aspirante a Encargista deberá completar su Expediente Digital mediante la captura y carga de fotografías legibles, auténticas y vigentes (comprimidas en formato JPEG de hasta 7 MB) que incluyen: (a) fotografía personal de perfil; (b) cédula de identidad; (c) licencia de conducir; (d) carnet de circulación; (e) tarjeta de circulación; (f) cuatro (4) fotografías obligatorias del vehículo (frontal, trasera, lateral izquierda y lateral derecha); y (g) datos descriptivos del vehículo: tipo (motocicleta, bicicleta o automóvil), marca, modelo, color y placa (obligatoria para motos y carros).</p>
+  <p><strong>14.2. Estados de revisión administrativa.</strong> El Expediente Digital atravesará los siguientes estados posibles: borrador, en revisión, cambios solicitados, rechazado, activo o suspendido. Encárgalo se reserva la facultad discrecional de aprobar, requerir subsanaciones, rechazar o suspender cualquier solicitud o expediente vigente, sin que el envío de documentos genere derecho adquirido alguno a ser admitido en la Plataforma. El aspirante será notificado del resultado de la revisión a través de la propia aplicación, WhatsApp o correo electrónico.</p>
+
+  <h2 id="c15">15. Modos de Trabajo, Geolocalización, Ofertas, Códigos OTP y Sanciones</h2>
+  <p><strong>15.1. Modos de trabajo excluyentes.</strong> <strong>YoMeEncargo</strong> opera mediante dos (2) modos de trabajo mutuamente excluyentes: (a) <strong>«Órdenes»</strong> (destinado a la entrega de pedidos de Comercios Aliados y al traslado de Envíos de paquetería); y (b) <strong>«Viajes»</strong> (destinado al traslado de pasajeros en moto o carro). El Encargista mantiene una única conexión segura en tiempo real activa a la vez correspondiente al modo seleccionado; cambiar de modo reconecta el canal operativo.</p>
+  <p><strong>15.2. Disponibilidad y requisito de notificaciones.</strong> La activación del estado «Disponible» requiere que el Encargista otorgue y mantenga activo el permiso de notificaciones del sistema operativo; si dicho permiso es denegado o revocado, la Plataforma desactivará automáticamente su disponibilidad.</p>
+  <p><strong>15.3. Obligación de geolocalización continua en turno.</strong> Para recibir ofertas cercanas, calcular rutas/distancias mediante los servicios de mapas y permitir el seguimiento en tiempo real por parte del Cliente durante la ejecución de un servicio, el Encargista acepta expresamente que su dispositivo transmitirá coordenadas GPS periódicas: (a) en primer plano mediante comunicación en tiempo real de alta precisión (aproximadamente cada 2 segundos o 5 metros de desplazamiento, con latido cada 20 segundos; descartándose ubicaciones obsoletas mayores a 45 segundos); y (b) en segundo plano (mediante servicio en primer plano persistente / <em>Foreground Service</em> en Android y permiso «Siempre» en iOS) cada aproximadamente 60 segundos mientras esté disponible o mantenga un pedido, envío o viaje activo.</p>
+  <p><strong>15.4. Ofertas, vencimiento y suspensión por rachas de rechazo.</strong> Las ofertas entrantes se presentan durante un período limitado de treinta (30) segundos. En el modo de «Órdenes», si el Encargista acumula <strong>diez (10) rechazos explícitos consecutivos</strong>, la Plataforma podrá suspender temporalmente la visualización superpuesta de nuevas ofertas durante un período de enfriamiento de <strong>cinco (5) minutos</strong>. La expiración pasiva del temporizador no incrementa dicha racha y la aceptación de una oferta la reinicia.</p>
+  <p><strong>15.5. Reglas de cancelación operativa por el Encargista.</strong> Los Envíos no admiten rechazo explícito previo vía comunicación en tiempo real y solo pueden cancelarse en estado pendiente de recolección, retornándose la oferta al conjunto de conductores disponibles. Los Viajes pueden cancelarse mientras estén en estado aceptado o llegando, en cuyo caso se reasignarán a otro conductor sin volver a exhibirse al Encargista que canceló. Las cancelaciones reiteradas o injustificadas podrán motivar la revisión o suspensión de la cuenta.</p>
+  <p><strong>15.6. Protocolo estricto de códigos OTP y proximidad.</strong> El Encargista se obliga a cumplir rigurosamente los pasos de verificación: (a) en pedidos comerciales, exhibir al Comercio Aliado su código de retiro y recabar del Cliente el código de entrega de 4 dígitos; (b) en Envíos, ingresar el código de 4 dígitos del Remitente al recolectar y el código de 4 dígitos del Destinatario al entregar; y (c) en Viajes, marcar «Llegué» únicamente cuando se encuentre físicamente en el punto de recogida (validado por proximidad GPS en el servidor), ingresar el código de 4 dígitos para iniciar el traslado y el código de 4 dígitos para concluirlo.</p>
+
+  <h2 id="c16">16. Billetera del Encargista, Cobros en Efectivo, Deuda y Retiros</h2>
+  <p><strong>16.1. Registro bimonetario y tasa congelada.</strong> El saldo del Encargista se expresa principalmente en <strong>bolívares (Bs.)</strong> como moneda de liquidación, acompañado de su valor referencial en dólares estadounidenses (USD) conforme a la Tasa BCV. Cada movimiento registrado (incluyendo ingresos por pedidos, envíos y viajes pagados por banco o en efectivo, comisiones de plataforma, retiros, bonificaciones, reembolsos, propinas, deudas, pagos y ajustes contables) almacena el tipo de cambio BCV congelado correspondiente al instante de la operación.</p>
+  <p><strong>16.2. Cobros en efectivo y saldo deudor.</strong> En pedidos comerciales o Viajes abonados total o parcialmente en efectivo, el Encargista deberá recaudar del Cliente el importe exacto indicado en pantalla. El Encargista reconoce que dicho importe incluye tanto su tarifa o ganancia correspondiente como los montos que pertenecen al Comercio Aliado y/o a Encárgalo en concepto de comisión de plataforma. En consecuencia, tales importes podrán debitarse de su saldo interno, generando eventualmente un <strong>saldo negativo o deuda</strong> a favor de la Plataforma. Encárgalo se reserva el derecho de compensar automáticamente cualquier deuda pendiente con futuros ingresos, bonificaciones o créditos del Encargista, así como de restringir la recepción de nuevas ofertas o suspender la cuenta en caso de saldos deudores impagos.</p>
+  <p><strong>16.3. Condiciones estrictas de retiro de saldo.</strong> El Encargista solo podrá solicitar retiros cuando su cuenta cumpla acumulativamente todas las condiciones siguientes: (a) encontrarse en zona habilitada para retiros; (b) alcanzar o superar el monto mínimo de retiro vigente en bolívares; (c) tener debidamente registrados y verificados sus datos de <strong>Pago Móvil</strong> (teléfono, código de banco y cédula/RIF); (d) no mantener otra solicitud de retiro activa en estado pendiente o en procesamiento; y (e) respetar la frecuencia máxima de <strong>una (1) solicitud de retiro cada veinticuatro (24) horas</strong>. Cada solicitud abarcará la totalidad del saldo disponible retirable en ese momento, descontándose de inmediato hasta su liquidación.</p>
+
+  <h2 id="c17">17. Condiciones para Comercios Aliados (App Negocios y Panel Web)</h2>
+  <p><strong>17.1. Alcance y representación.</strong> Las presentes disposiciones regulan el acceso y uso de la aplicación móvil <strong>Encárgalo Negocios</strong> y de la plataforma web <strong>Encárgalo Panel de Negocios</strong> por parte de los Comercios Aliados y sus Empleados Autorizados. Toda persona que inicie sesión en dichas herramientas declara contar con facultades suficientes otorgadas por el titular o representante legal del Comercio Aliado para comprometerlo frente a Encárgalo y frente a los Usuarios Clientes.</p>
+  <p><strong>17.2. Datos maestros del establecimiento.</strong> La información maestra del Comercio Aliado (razón o nombre comercial, <em>slug</em>, tipo de local, dirección física, coordenadas geográficas, teléfono de contacto, logotipo, imagen de portada y horarios generales) es cargada y mantenida de forma centralizada por Encárgalo; cualquier modificación deberá solicitarse a través de los canales oficiales de soporte (WhatsApp +58 422-1750513), aportando los respaldos que la Plataforma requiera.</p>
+  <p><strong>17.3. Disponibilidad operativa y tiempos de respuesta.</strong> El Comercio Aliado es responsable de mantener actualizado su estado de apertura o cierre y de garantizar una conexión a internet estable y un dispositivo operativo para mantener activo el canal de comunicación en tiempo real de recepción de pedidos. El Comercio Aliado se obliga a aprobar o rechazar cada pedido entrante de manera diligente, a iniciar su preparación oportunamente y a marcarlo como «Listo» únicamente cuando se encuentre debidamente empaquetado, sellado y apto para su despacho.</p>
+  <p><strong>17.4. Entrega mediante código OTP y privacidad del Cliente.</strong> El Comercio Aliado solo deberá entregar el Pedido al Encargista asignado previa verificación e ingreso exitoso del código OTP de cuatro (4) dígitos suministrado por el Encargista. En cumplimiento del principio de minimización de datos, las interfaces actuales de <strong>Encárgalo Negocios</strong> y del <strong>Panel de Negocios</strong> no exhiben datos personales directos del Cliente (tales como nombre, teléfono, dirección exacta o comprobante de pago) ni identidad personal del Encargista; cualquier intento del Comercio Aliado de eludir dicha restricción o de captar indebidamente clientes fuera de la Plataforma constituirá incumplimiento grave.</p>
+
+  <h2 id="c18">18. Catálogo, Horarios, Comisiones, Subsidios, Liquidaciones y Datos</h2>
+  <p><strong>18.1. Responsabilidad exclusiva sobre productos y precios.</strong> El Comercio Aliado garantiza que todos los bienes publicados en su catálogo (descripciones, fotografías en formatos JPEG/PNG/WEBP, precios en USD referenciales, sabores, adiciones, categorías, horarios de disponibilidad y etiquetas de estado) son lícitos, veraces, cumplen íntegramente las normas sanitarias, bromatológicas, de etiquetado, precios, propiedad industrial y defensa del consumidor aplicables, y se encuentran disponibles para su venta inmediata.</p>
+  <p><strong>18.2. Comisiones y neto a recibir.</strong> Por cada Pedido completado a través del Ecosistema Encárgalo, la Plataforma deducirá del monto total de la venta la comisión de intermediación tecnológica acordada con el Comercio Aliado, reflejando el resultado como «Neto a recibir». Encárgalo podrá ajustar las tasas de comisión o condiciones comerciales previa notificación al Comercio Aliado.</p>
+  <p><strong>18.3. Movimientos contables, subsidios y liquidaciones.</strong> El saldo actual del local y el registro histórico de movimientos contemplan conceptos tales como ventas por entrega con pago bancario, ventas en efectivo, liquidaciones al establecimiento, ajustes a favor o en contra y subsidios por promociones de lanzamiento, referenciados en USD y/o bolívares conforme a la Tasa BCV. Cuando se encuentre habilitada la exportación de archivos CSV de movimientos, el Comercio Aliado deberá custodiar dicha información con estricta confidencialidad y fines exclusivamente contables y fiscales.</p>
+  <p><strong>18.4. Obligaciones tributarias del Comercio Aliado.</strong> El Comercio Aliado es el único obligado a emitir las facturas fiscales, notas de crédito, recibos y comprobantes tributarios que correspondan conforme a la legislación fiscal aplicable respecto de los bienes vendidos a los Clientes finales, así como a declarar y enterar los impuestos nacionales, estadales y municipales que graven su actividad.</p>
+
+  <h2 id="c19">19. Servicios de Terceros, Mapas, Navegación y Telecomunicaciones</h2>
+  <p>El Ecosistema Encárgalo integra e interactúa con servicios y proveedores externos, respecto de los cuales el Usuario acepta someterse a sus respectivos términos, políticas y limitaciones técnicas:</p>
+  <ol class="alpha">
+    <li><strong>Google LLC (Google Maps Platform, Google Routes servicio de servidor v2, Google Navigation SDK, Google Sign-In y Firebase Cloud Messaging):</strong> Utilizado para autenticación OAuth, mapas interactivos, autocompletado y geocodificación inversa de direcciones, cálculo de rutas y distancias, navegación giro a giro para Encargistas y envío de notificaciones push. El uso del módulo de navegación en <strong>YoMeEncargo</strong> se encuentra adicionalmente sujeto a la aceptación del aviso legal de Google Maps Navigation SDK exhibido en pantalla antes de su inicialización.</li>
+    <li><strong>Cloudinary y servicios de almacenamiento en la nube:</strong> Utilizados para alojar y optimizar imágenes, logotipos, fotografías de productos, paquetes, expedientes KYC y comprobantes de devolución o liquidación.</li>
+    <li><strong>Meta Platforms, Inc. (Meta Pixel y WhatsApp):</strong> El sitio web encargalo.app utiliza Meta Pixel con fines de medición de campañas publicitarias, y los canales de soporte, incorporación y compartición redirigen externamente a la aplicación o servicio web WhatsApp.</li>
+    <li><strong>Servicios de distribución y actualización (Google Play Store, Apple App Store, Expo Updates):</strong> Las aplicaciones móviles se distribuyen a través de las tiendas oficiales y pueden descargar actualizaciones inalámbricas (<em>Over-The-Air</em> / OTA) o solicitar actualizaciones en la aplicación (<em>In-App Updates</em>) para mantener la seguridad y compatibilidad operativa.</li>
+    <li><strong>Proveedores de telemetría y observabilidad:</strong> El ecosistema incorpora herramientas de monitoreo de rendimiento y errores (servicios de observabilidad y registro técnico de rendimiento) para garantizar la estabilidad del servicio.</li>
+  </ol>
+  <p>Encárgalo no controla ni responde por interrupciones, cambios unilaterales de precios, imprecisiones cartográficas, rutas sugeridas erróneas o incidentes de seguridad originados en infraestructuras o servicios de terceros.</p>
+
+  <h2 id="c20">20. Conductas Prohibidas, Prevención de Fraude y Uso Aceptable</h2>
+  <p>Queda terminante y absolutamente prohibido a cualquier Usuario (Cliente, Encargista, Comercio Aliado o Empleado Autorizado), directa o indirectamente:</p>
+  <ol class="alpha">
+    <li>Utilizar la Plataforma para fines ilícitos, fraudulentos, engañosos, difamatorios, abusivos o contrarios al orden público y las buenas costumbres;</li>
+    <li>Suministrar comprobantes de Pago Móvil falsos, alterados, duplicados, pertenecientes a terceros sin autorización o correspondientes a referencias previamente utilizadas;</li>
+    <li>Suplantar la identidad de otra persona, falsificar documentos del Expediente Digital (KYC), alterar placas o utilizar cuentas múltiples para eludir bloqueos, deudas o límites de retiro;</li>
+    <li>Ejecutar ingeniería inversa, descompilación, desensamblado, extracción automatizada de datos (<em>scraping</em>), interceptación de tráfico comunicación en tiempo real o servicio de servidor, pruebas de intrusión no autorizadas o ataques de denegación de servicio;</li>
+    <li>Manipular coordenadas GPS mediante aplicaciones de falsificación de ubicación (<em>mock location / GPS spoofing</em>) con el fin de alterar tarifas, distancias, asignación de ofertas o verificaciones de proximidad;</li>
+    <li>Eludir el pago de comisiones o tarifas mediante acuerdos clandestinos fuera de la Plataforma respecto de solicitudes originadas en Encárgalo;</li>
+    <li>Introducir virus, código malicioso, <em>malware</em>, <em>trojans</em> o cualquier componente susceptible de dañar, sobrecargar o deteriorar los servidores de Encárgalo o dispositivos de terceros;</li>
+    <li>Acosar, amenazar, discriminar o vulnerar la integridad física o psicológica de cualquier otro Usuario, Encargista, Comercio Aliado o miembro del equipo de soporte de Encárgalo.</li>
+  </ol>
+
+  <h2 id="c21">21. Propiedad Intelectual, Licencias y Enlaces Profundos</h2>
+  <p><strong>21.1. Titularidad exclusiva.</strong> Todos los derechos de propiedad intelectual e industrial sobre el Ecosistema Encárgalo —incluyendo código fuente y objeto, bases de datos, algoritmos de despacho e indexación geoespacial, arquitecturas de servicio de servidor y comunicación en tiempo real, logotipos, isotipos, imagotipos, marcas comerciales («Encárgalo», «YoMeEncargo», «Encárgalo Negocios», «Encárgalo Express»), nombres de dominio, diseños gráficos, iconografía, sonidos de alerta, textos y documentación— son de propiedad exclusiva de Encárgalo o de sus respectivos licenciantes.</p>
+  <p><strong>21.2. Licencia limitada y revocable.</strong> Encárgalo concede únicamente una licencia personal, limitada, no exclusiva, intransferible, no sublicenciable y revocable en cualquier momento para instalar y utilizar las aplicaciones o acceder al Panel web exclusivamente conforme a los fines permitidos por este instrumento.</p>
+  <p><strong>21.3. Licencia sobre contenidos de Usuarios y Comercios.</strong> Al cargar fotografías de productos, logotipos, portadas, descripciones o contenido comercial, el Comercio Aliado declara poseer los derechos necesarios y concede a Encárgalo una licencia mundial, gratuita, no exclusiva y sublicenciable para reproducir, almacenar, redimensionar, comprimir, exhibir públicamente y promocionar dichos contenidos en la Plataforma, redes sociales y material publicitario de Encárgalo.</p>
+  <p><strong>21.4. Enlaces profundos y slugs reservados.</strong> Los enlaces compartidos bajo el formato encargalo.app/nombre-del-local son gestionados exclusivamente por Encárgalo. Los identificadores legales y del sistema (tales como los correspondientes a la política de privacidad, los términos y condiciones y la eliminación de cuenta) se encuentran estrictamente reservados y no podrán ser asignados a Comercios Aliados.</p>
+
+  <h2 id="c22">22. Suspensión, Terminación y Eliminación de Cuentas</h2>
+  <p><strong>22.1. Facultades de suspensión y terminación por Encárgalo.</strong> Encárgalo podrá, a su sola discreción, de forma temporal o definitiva, con o sin previo aviso, restringir funcionalidades, inhabilitar accesos, revocar sesiones activas o cancelar definitivamente cualquier cuenta cuando: (a) detecte o sospeche razonablemente incumplimientos a estos Términos y Condiciones; (b) existan indicios de fraude, manipulación de pagos o falsificación documental; (c) el Encargista mantenga saldo deudor impago o incumpla normas de seguridad vial; (d) el Comercio Aliado registre tasas excesivas de rechazo o quejas reiteradas; o (e) lo exija una autoridad administrativa o judicial competente.</p>
+  <p><strong>22.2. Eliminación voluntaria de cuenta y período de gracia de treinta (30) días.</strong> Todo Usuario Cliente (<strong>Encárgalo</strong>) o Encargista (<strong>YoMeEncargo</strong>) podrá solicitar la eliminación de su cuenta y sus datos personales desde la propia aplicación (donde dicha opción se encuentre habilitada) o a través de los canales indicados en <a href="eliminar-cuenta.html">eliminar-cuenta.html</a> (WhatsApp +58 422-1750513 o soporte@encargalo.app). Recibida la solicitud:</p>
+  <ol class="roman">
+    <li>La cuenta quedará marcada como pendiente de eliminación/suspendida y se cerrarán de inmediato todas las sesiones activas;</li>
+    <li>Se abrirá un <strong>período de gracia de treinta (30) días calendario</strong> durante el cual el Usuario podrá cancelar la solicitud y reactivar automáticamente su cuenta con solo volver a iniciar sesión;</li>
+    <li>Transcurridos los treinta (30) días sin reactivación, la cuenta y sus datos personales identificables serán eliminados de forma permanente e irreversible, subsistiendo únicamente los registros anonimizados o bloqueados necesarios para cumplir obligaciones legales, fiscales, contables, de auditoría o resolución de disputas;</li>
+    <li>Si existieren saldos positivos, devoluciones en curso, retiros pendientes o deudas exigibles, Encárgalo podrá diferir la supresión definitiva hasta que tales obligaciones sean debidamente liquidadas o resueltas.</li>
+  </ol>
+
+  <h2 id="c23">23. Exención de Garantías y Limitación Exhaustiva de Responsabilidad</h2>
+  <p><strong>23.1. Provisión «tal cual» y «según disponibilidad».</strong> EL ECOSISTEMA ENCÁRGALO, SUS APLICACIONES MÓVILES, PANELES WEB, servicio de servidorS, WEBSOCKETS Y SERVICIOS ASOCIADOS SE PROPORCIONAN «TAL CUAL» (<em>AS IS</em>) Y «SEGÚN DISPONIBILIDAD» (<em>AS AVAILABLE</em>), SIN GARANTÍAS DE NINGÚN TIPO, EXPRESAS, IMPLÍCITAS O LEGALES, INCLUYENDO, SIN LIMITACIÓN, GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, EXACTITUD, DISPONIBILIDAD ININTERRUMPIDA, AUSENCIA DE ERRORES, LATENCIA O AUSENCIA DE INTERRUPCIONES DE RED.</p>
+  <p><strong>23.2. Exclusión de daños indirectos y consecuentes.</strong> EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEGISLACIÓN APLICABLE, EN NINGÚN CASO ENCÁRGALO, SUS SOCIOS, ACCIONISTAS, DIRECTIVOS, ADMINISTRADORES, EMPLEADOS, CONTRATISTAS, LICENCIANTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, PUNITIVOS, EJEMPLARES O CONSECUENTES —INCLUYENDO LUCRO CESANTE, PÉRDIDA DE INGRESOS, PÉRDIDA DE OPORTUNIDADES COMERCIALES, PÉRDIDA DE DATOS, INTERRUPCIÓN DEL NEGOCIO, DAÑO EMERGENTE, DAÑO MORAL O PERJUICIOS DERIVADOS DEL USO O LA IMPOSIBILIDAD DE USO DE LA PLATAFORMA— AUN CUANDO HUBIEREN SIDO ADVERTIDOS DE LA POSIBILIDAD DE TALES DAÑOS.</p>
+  <p><strong>23.3. Exclusión de responsabilidad por hechos de terceros.</strong> Encárgalo no responderá por: (a) intoxicaciones alimentarias, reacciones alérgicas, defectos ocultos, vencimiento o inadecuada manipulación de productos elaborados o vendidos por Comercios Aliados; (b) accidentes de tránsito, colisiones, lesiones personales, fallecimientos, robos, hurtos, daños materiales a vehículos o a bienes de terceros ocurridos durante la ejecución de pedidos, envíos o viajes; (c) pérdida, extravío, deterioro o sustracción de paquetes en la vertical de Envíos, particularmente tratándose de bienes prohibidos o con valor superior al límite permitido; (d) fallos en bancos receptores o emisores, redes interbancarias (Suiche 7B, Conexus u otras), sistemas de Débito Inmediato o servicios de telefonía móvil; ni (e) errores o interrupciones imputables a Google Maps, Cloudinary, Firebase, Expo u otros proveedores externos.</p>
+  <p><strong>23.4. Tope máximo acumulado de responsabilidad.</strong> En el supuesto hipotético de que una autoridad judicial o arbitral competente determinase la existencia de responsabilidad civil imputable a Encárgalo no susceptible de exclusión legal, la responsabilidad económica total y acumulada de Encárgalo frente al reclamante por cualquier causa o conjunto de causas quedará estrictamente limitada al menor de los siguientes valores: (i) el monto total de las comisiones netas efectivamente percibidas por Encárgalo respecto de la transacción específica que dio origen al reclamo; o (ii) el equivalente en bolívares a cincuenta dólares estadounidenses (USD 50,00) calculados a la Tasa BCV vigente en la fecha del evento.</p>
+
+  <h2 id="c24">24. Indemnización y Defensa a Cargo del Usuario</h2>
+  <p>El Usuario (sea Cliente, Encargista, Comercio Aliado o Empleado Autorizado) se obliga a defender, indemnizar y mantener indemne y a salvo a Encárgalo, sus empresas vinculadas, directores, representantes, empleados y proveedores frente a cualquier reclamación, demanda, acción administrativa, sanción fiscal, multa, pérdida, daño, perjuicio, costo o gasto (incluyendo honorarios razonables de abogados y costas procesales) que se derive o guarde relación con: (a) el uso indebido del Ecosistema Encárgalo; (b) el incumplimiento de cualquiera de las cláusulas de estos Términos y Condiciones o de la Política de Privacidad; (c) la violación de leyes aplicables o derechos de terceros (incluyendo derechos de propiedad intelectual, protección al consumidor, privacidad, tránsito terrestre o tributarios); (d) el contenido o productos publicados por el Comercio Aliado; o (e) el transporte de pasajeros o bienes prohibidos en las verticales de Viajes o Envíos.</p>
+
+  <h2 id="c25">25. Fuerza Mayor y Caso Fortuito</h2>
+  <p>Encárgalo no será responsable por el retraso, suspensión, degradación o incumplimiento de cualquiera de sus servicios u obligaciones cuando ello obedezca a eventos de Fuerza Mayor o caso fortuito, comprendiendo enunciativamente: fallos o racionamientos del sistema eléctrico nacional, interrupciones de telecomunicaciones o proveedores de internet, caída de centros de datos o proveedores cloud, desastres naturales, inundaciones, sismos, epidemias, huelgas, conmoción civil, protestas, bloqueos viales, escasez de combustible, actos de gobierno, medidas económicas o cambiarias extraordinarias, fallos masivos de la banca nacional o ataques cibernéticos de gran escala.</p>
+
+  <h2 id="c26">26. Modificaciones, Actualizaciones OTA y Continuidad del Servicio</h2>
+  <p><strong>26.1. Modificación unilateral de los Términos.</strong> Encárgalo se reserva el derecho de modificar, actualizar, ampliar, restringir o sustituir los presentes Términos y Condiciones en cualquier momento y por cualquier causa operativa, técnica, comercial o legal. La versión actualizada se publicará en https://encargalo.app/terminos-y-condiciones con indicación de la fecha de entrada en vigor y podrá comunicarse mediante avisos dentro de las aplicaciones o por correo electrónico o WhatsApp. El uso continuado de cualquier componente del ecosistema tras la publicación implicará la aceptación plena e incondicional de las modificaciones.</p>
+  <p><strong>26.2. Cambios técnicos y actualizaciones forzadas.</strong> Encárgalo podrá modificar, suspender temporal o definitivamente cualquier funcionalidad, servicio de servidor, pantalla o vertical del ecosistema, así como distribuir actualizaciones obligatorias de las aplicaciones móviles mediante las tiendas oficiales o vía OTA (<em>Expo Updates</em>). El Usuario que se niegue a instalar versiones actualizadas podrá verse impedido de continuar utilizando el servicio por razones de seguridad o compatibilidad.</p>
+
+  <h2 id="c27">27. Nulidad Parcial, No Renuncia, Cesión y Acuerdo Íntegro</h2>
+  <p><strong>27.1. Divisibilidad (<em>Severability</em>).</strong> Si cualquier cláusula, numeral o disposición de estos Términos y Condiciones fuere declarada nula, inválida, ilegal o inexigible por autoridad competente, dicha declaración no afectará la validez, legalidad ni exigibilidad de las restantes cláusulas, las cuales continuarán en pleno vigor y efecto.</p>
+  <p><strong>27.2. No renuncia.</strong> La falta o demora de Encárgalo en ejercer cualquier derecho, facultad o acción conferida por este instrumento no se interpretará jamás como una renuncia a dicho derecho ni impedirá su ejercicio posterior.</p>
+  <p><strong>27.3. Cesión.</strong> El Usuario no podrá ceder, transferir ni delegar los derechos u obligaciones derivados del presente contrato sin la autorización previa y por escrito de Encárgalo. Encárgalo podrá ceder libremente su posición contractual, activos o derechos a cualquier sociedad afiliada, sucesora o adquirente en virtud de fusión, escisión, reorganización corporativa o venta de activos, sin requerir consentimiento adicional del Usuario.</p>
+  <p><strong>27.4. Acuerdo íntegro.</strong> Estos Términos y Condiciones, junto con los documentos expresamente incorporados por referencia en la Cláusula 1.2, constituyen el acuerdo íntegro y exclusivo entre el Usuario y Encárgalo respecto del objeto regulado, sustituyendo y dejando sin efecto cualquier acuerdo, entendimiento o versión anterior.</p>
+
+  <h2 id="c28">28. Legislación Aplicable, Jurisdicción y Resolución de Controversias</h2>
+  <p>Los presentes Términos y Condiciones se regirán, interpretarán y ejecutarán de conformidad con las leyes sustantivas y adjetivas de la <strong>República Bolivariana de Venezuela</strong> (incluyendo la Ley Especial contra los Delitos Informáticos, la Ley sobre Mensajes de Datos y Firmas Electrónicas, el Código de Comercio, el Código Civil y demás disposiciones vigentes aplicables), sin perjuicio de las normas imperativas que resulten aplicables al Usuario en virtud de su ubicación geográfica. Ante cualquier controversia, disputa o reclamo derivado de la interpretación, validez, ejecución o terminación del presente contrato, las partes se comprometen a procurar inicialmente una solución amistosa y directa durante un plazo de treinta (30) días calendario contados a partir de la notificación escrita remitida a soporte@encargalo.app. De no lograrse acuerdo en dicho plazo, toda controversia será sometida a la jurisdicción exclusiva de los tribunales competentes de la República Bolivariana de Venezuela que correspondan conforme a derecho.</p>
+
+  <h2 id="c29">29. Canales Oficiales de Atención, Notificaciones y Contacto</h2>
+  <p>Para cualquier consulta, solicitud legal, notificación formal, reporte de incidencias, reclamaciones de pedidos, solicitudes de modificación de datos maestros de Comercios Aliados o requerimientos relacionados con el presente instrumento, el Usuario podrá comunicarse únicamente a través de los siguientes canales oficiales:</p>
   <ul>
-    <li>Debes proporcionar información veraz y actualizada al registrarte.</li>
-    <li>Eres responsable de mantener la confidencialidad de tu contraseña.</li>
-    <li>Debes ser mayor de 18 años para crear una cuenta.</li>
-    <li>Nos reservamos el derecho de suspender cuentas que incumplan estos términos.</li>
-    <li>Puedes solicitar la eliminación de tu cuenta y tus datos en cualquier momento; el proceso y los plazos están descritos en nuestra <a href="politica-de-privacidad.html">Política de Privacidad</a>.</li>
+    <li><strong>Correo electrónico oficial de soporte y asuntos legales:</strong> <a href="mailto:soporte@encargalo.app">soporte@encargalo.app</a></li>
+    <li><strong>Línea oficial de atención por WhatsApp:</strong> <a href="https://wa.me/584221750513" target="_blank" rel="noopener">+58 422-1750513</a> (también accesible desde la sección «Servicio al cliente» en <strong>Encárgalo</strong> y desde los enlaces de ayuda en <strong>Encárgalo Negocios</strong> y <strong>Encárgalo Panel de Negocios</strong>).</li>
+    <li><strong>Sitio web institucional y documentos legales:</strong> <a href="https://encargalo.app">https://encargalo.app</a> · <a href="politica-de-privacidad.html">Política de Privacidad</a> · <a href="eliminar-cuenta.html">Eliminar mi cuenta</a>.</li>
   </ul>
+  <p><em>Advertencia de seguridad:</em> Ningún representante oficial de Encárgalo le solicitará jamás sus contraseñas ni códigos OTP de Débito Inmediato por WhatsApp, llamadas o correo electrónico. El Usuario no deberá incluir contraseñas ni datos bancarios sensibles en formularios de soporte.</p>
 
-  <h2>4. Pedidos y pagos</h2>
-  <ul>
-    <li>Los precios mostrados en la app están sujetos a cambios sin previo aviso.</li>
-    <li>Los métodos de pago disponibles incluyen los que se muestran dentro de la app (ej. Pago Móvil).</li>
-    <li>Es tu responsabilidad verificar los datos de tu pedido antes de confirmarlo.</li>
-    <li>Las devoluciones y reembolsos se gestionan según el proceso descrito en la sección "Mis devoluciones" de la app. Para pagarte una devolución por Pago Móvil, deberás registrar tu teléfono, banco y número de cédula/RIF asociados a esa cuenta.</li>
-  </ul>
-
-  <h2>5. Uso aceptable</h2>
-  <p>Te comprometes a no usar la app para:</p>
-  <ul>
-    <li>Actividades fraudulentas o ilegales</li>
-    <li>Interferir con el funcionamiento normal de la plataforma</li>
-    <li>Suplantar la identidad de otra persona</li>
-  </ul>
-
-  <h2>6. Encargistas y tiendas aliadas</h2>
-  <p>Los encargistas y tiendas aliadas son terceros independientes. Encárgalo facilita la conexión entre las partes, pero no garantiza la disponibilidad, calidad o tiempos de entrega de forma absoluta.</p>
-  <p>Si usas la app yome-encargo como encargista, adicionalmente aceptas que:</p>
-  <ul>
-    <li>Compartes tu ubicación en tiempo real mientras la app está abierta, para que se te asignen pedidos cercanos y se calculen rutas y distancias.</li>
-    <li>Tu saldo (en bolívares y dólares, según tasa BCV), el historial de tus comisiones y tus solicitudes de retiro se gestionan dentro de la app; eres responsable de verificar que tus datos de cobro sean correctos.</li>
-    <li>Debes completar tu expediente/perfil de verificación (incluyendo los documentos y fotos requeridos) para poder operar como encargista en la plataforma.</li>
-  </ul>
-
-  <h2>7. Propiedad intelectual</h2>
-  <p>El logotipo, diseño y contenido de la app son propiedad de Encárgalo y no pueden ser reproducidos sin autorización.</p>
-
-  <h2>8. Limitación de responsabilidad</h2>
-  <p>Encárgalo no se hace responsable por daños indirectos derivados del uso de la app, en la medida permitida por la ley aplicable.</p>
-
-  <h2>9. Modificaciones</h2>
-  <p>Podemos modificar estos Términos y Condiciones en cualquier momento. El uso continuado de la app tras una actualización implica la aceptación de los nuevos términos.</p>
-
-  <h2>10. Ley aplicable</h2>
-  <p>Estos términos se rigen por las leyes de la República Bolivariana de Venezuela, sin perjuicio de otras normativas aplicables según tu ubicación.</p>
-
-  <h2>11. Contacto</h2>
-  <p>Para dudas sobre estos términos, contáctanos por WhatsApp desde la sección "Servicio al cliente" dentro de la app, o escríbenos a <strong>soporte@encargalo.app</strong>.</p>
+  <div class="legal-footer">
+    <strong>FIN DE LOS TÉRMINOS Y CONDICIONES GENERALES DEL ECOSISTEMA ENCÁRGALO.</strong><br>
+    Versión 3.0.0 — Vigente desde el 26 de diciembre de 2026.<br>
+    Documento aplicable de manera conjunta a <em>Encárgalo</em>, <em>YoMeEncargo</em>, <em>Encárgalo Negocios</em>, <em>Encárgalo Panel de Negocios</em> y <em>encargalo.app</em>.
+  </div>
 </div>
 </body>
 </html>
